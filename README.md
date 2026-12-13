@@ -1,6 +1,6 @@
 # DGTH - Prototipo Web de Chat Embebido 
 
-Sitio web estático publicado mediante **GitHub Pages** (`dgthtxd.github.io`) como prueba de concepto para incrustar una ventana flotante de chat conectada a un flujo webhook de **n8n** (`n8n.txdpucp.net`).
+Sitio web estático publicado mediante **GitHub Pages** (`dgthtxd.github.io`) como prueba de concepto para incrustar una ventana flotante de chat conectada a un flujo webhook de **n8n**.
 
 ---
 
